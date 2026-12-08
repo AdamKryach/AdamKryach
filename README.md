@@ -37,7 +37,7 @@
       </a>
     </td>
     <td align="center" width="96">
-      <a href="https://instagram.com/a.k__dev">
+      <a href="https://instagram.com/a.k__dev2">
         <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
       </a>
     </td>
@@ -69,11 +69,11 @@
 
 ```js
 const AdamKryach = {
-  skills: ['Web Apps', 'Cyber Security Tools', 'Games', 'UI/UX'],
+  skills: ['Web Apps', 'Cyber Security Tools', 'Games', 'UI/UX', 'Software Development'],
   featuredProject: 'ptero dashboard',
   hobbies: ['Development', 'Innovation', 'Building Cool Stuff'],
   contact: 'kryach1adam@gmail.com',
-  socials: ['https://instagram.com/a.k__dev']
+  socials: ['https://instagram.com/a.k__dev2']
 };
 ```
 </details>
