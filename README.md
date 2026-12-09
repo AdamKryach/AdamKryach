@@ -64,8 +64,8 @@
 <details open>
   <summary><h2>👨‍💻 About Me</h2></summary>
 
-> **Full Stack Developer & Cyber Security Student**  
-> I love building everything from websites to games and cyber security tools. I'm always developing, learning, and bringing new ideas to life!
+> **Full Stack Developer & Cyber Security Expert**  
+> I love building everything from websites , Apps to games and cyber security tools. I'm always developing, learning, and bringing new ideas to life!
 
 ```js
 const AdamKryach = {
